@@ -19,7 +19,8 @@ print(f"Binary representation of {a} is: {bin(a)}")
 ```
 ## Output
 
-<img width="531" height="188" alt="{450F4010-5BC6-4507-A381-176B089198E4}" src="https://github.com/user-attachments/assets/7e3794d1-a574-43c8-9aef-7cfe810ad226" />
+<img width="918" height="188" alt="image" src="https://github.com/user-attachments/assets/b0f83ab8-74d6-4287-99fa-7a344911574b" />
+
 
 ## Result
 Thus, the Python program to convert the number 16 into its binary representation using the built-in bin() function was successfully implemented and executed, and the output was verified.
@@ -48,7 +49,7 @@ result(a, b)
 ```
 ## Output
 
-<img width="423" height="241" alt="{E6ACED8F-BAE8-4F5D-A27C-8A06E58C4405}" src="https://github.com/user-attachments/assets/59d7ee4b-bf33-478a-b768-b9096a4f28f7" />
+<img width="921" height="213" alt="image" src="https://github.com/user-attachments/assets/973ca721-8280-4213-a1f4-7bba087e5c69" />
 
 ## Result
 Thus, the Python program to find the modulo of two numbers using a user-defined function was successfully implemented and executed, and the output was verified.
@@ -74,7 +75,8 @@ print(f"The sum of {a} and {b} is: {f(a, b)}")
 ```
 ## Output
 
-<img width="488" height="236" alt="{24A7D207-4243-4989-9378-56F934151F41}" src="https://github.com/user-attachments/assets/f1694b5c-5d47-45c7-91d3-2233f82079b6" />
+<img width="927" height="182" alt="image" src="https://github.com/user-attachments/assets/50a0775c-ef4b-441e-9d63-0c832af0c5ae" />
+
 
 ## Result
 Thus, the Python program using a lambda function to find the sum of two numbers was successfully implemented and executed, and the output was verified.
@@ -117,7 +119,8 @@ for i in range(rows):
 ```
 ## Sample Output
 
-<img width="494" height="342" alt="{35532963-D816-4392-ADCB-325DF43D3CC8}" src="https://github.com/user-attachments/assets/ce639780-c7f8-40b4-9be7-fb7af8e7f9fe" />
+<img width="923" height="322" alt="image" src="https://github.com/user-attachments/assets/1aa387f8-813b-47ba-b99d-61b4123ec6b0" />
+
 
 ## Result
 Thus, the Python program to generate Pascal’s Triangle for a user-defined number of rows was successfully implemented and executed, and the output was verified.
@@ -157,9 +160,8 @@ else:
 ```
 ## Output
 
-<img width="427" height="221" alt="{EE54CF50-C3E9-430A-A4AC-9E35602AAAE6}" src="https://github.com/user-attachments/assets/8d9fb03c-5aef-468f-ada3-0dea75c25bb7" />
+<img width="925" height="232" alt="image" src="https://github.com/user-attachments/assets/2181e792-e37d-48f3-a4ef-955c83896aaf" />
 
-<img width="453" height="195" alt="{D670CBFB-26CD-46F1-9479-BADCF19C9DB7}" src="https://github.com/user-attachments/assets/3416b5a7-b9e4-498d-bb25-a87e726441a6" />
 
 ## Result
 Thus, the Python program to check whether a given number is a palindrome using loops was successfully implemented and executed, and the output was verified.
